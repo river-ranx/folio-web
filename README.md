@@ -2,20 +2,42 @@
 
 The marketing website for **Folio Pro**, a Mac app for the files your AI agents write: run Claude Code, ChatGPT and Gemini side by side, read and edit Markdown and Office files in place, and undo any bad edit with version history. Windows is coming.
 
-Folio Pro is the only edition on the site, and every download button points to `releases/latest/download/Folio-Pro.zip` (the latest GitHub Release asset). The URL lives in one place: the `PRO_URL` constant in `index.html`'s `applyI18n`.
+Folio Pro is the only edition on the site, and every download button points to `releases/latest/download/Folio-Pro.zip` (the latest GitHub Release asset). The URL lives in one place: the `PRO_URL` constant in `scripts/build.py`.
 
 🌐 **Live**: [https://river-ranx.github.io/folio-web/](https://river-ranx.github.io/folio-web/)
 
 ## Stack
 
-- Pure static site — single `index.html`, no build step, no framework
-- Inline CSS / vanilla JS for theme & i18n
-- Hosted on GitHub Pages (main branch, root)
+- Static site, hosted on GitHub Pages (main branch, root)
+- Pages are **generated** by `scripts/build.py` (standard library only) from `src/` — the HTML in the repo root is build output, don't edit it by hand
+- Shared `assets/site.css` and `assets/site.js`; no framework
 
-## Languages
+## Pages and languages
 
-- English (default)
-- 简体中文 (via the globe toggle in the top-right; choice persists in `localStorage`)
+Each language is its own URL with its text in the HTML (so crawlers need no JS), linked with `hreflang`:
+
+| Page | English | 简体中文 |
+| --- | --- | --- |
+| Home | `/` | `/zh/` |
+| Agents | `/ai-agents/` | `/zh/ai-agents/` |
+| Markdown editor | `/markdown-editor/` | `/zh/markdown-editor/` |
+| Office editor | `/office-editor/` | `/zh/office-editor/` |
+| PDF toolbox | `/pdf-toolbox/` | `/zh/pdf-toolbox/` |
+
+The home page sends first-time visitors whose browser prefers Chinese to `/zh/`; the language menu remembers an explicit choice in `localStorage`.
+
+## Editing
+
+```bash
+python3 scripts/build.py     # regenerate pages, sitemap.xml, robots.txt, 404.html — commit the output
+```
+
+- Copy (both languages): `src/i18n.json`
+- Page sections: `src/sections/*.html`, `src/hero.html`; which sections/FAQ items each landing page uses: `LANDINGS` in `scripts/build.py`
+- Canonical host: `SITE_URL` in `scripts/build.py` (change it once when moving to a custom domain, and add a `CNAME`; `robots.txt` only takes effect at a domain root)
+- Images: put PNG originals in `assets/landings/` / `assets/welcome/`, then `python3 scripts/build-images.py` (needs Pillow) makes the WebP/`-1000.webp` variants, icons and the social share images (`og-image.jpg` for home, `og-<slug>.jpg` per landing page; which screenshot each landing page uses is `og` in `LANDINGS`)
+- `sitemap.xml` `lastmod` and the `dateModified` in JSON-LD come from `scripts/lastmod.json`: a page's date only moves when its generated content changes, so commit that file together with the build output
+- Fonts: `python3 scripts/build-fonts.py` after Chinese copy gains new characters (see the script header)
 
 ## Local preview
 
@@ -31,13 +53,14 @@ Pushing to `main` is the deploy. GitHub Pages serves the repo root.
 ## Structure
 
 ```
-index.html              # Single-file site (HTML + CSS + JS + i18n dictionary)
+index.html, zh/, <slug>/, zh/<slug>/   # generated pages
+404.html, sitemap.xml, robots.txt      # generated
+src/                                   # i18n.json, hero, sections, svg defs
+scripts/                               # build.py, build-images.py, build-fonts.py
 assets/
-  app-icon.png          # Folio app icon
-  landings/             # Feature-section screenshots (Markdown, Word, PDF, EPUB, history, themes, Pro agent shots…)
-  welcome/              # Home-window screenshot used below the hero
+  site.css, site.js                    # shared styles / interactions
+  fonts/                               # self-hosted, SIL OFL
+  landings/, welcome/                  # screenshots (PNG originals + generated WebP)
+  app-icon.png, icon-180.png, favicon-32.png, og-image.jpg
+design/                                # design notes and tokens
 ```
-
-
-
-

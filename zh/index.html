@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('theme')==='dark')d.classList.add('dark');}catch(e){}})();</script>
+  <title>Folio for Mac：AI 写的 Markdown、Word、PDF，直接看、直接改</title>
+  <meta name="description" content="Folio 是一款 Mac 应用：Claude Code、ChatGPT、Gemini 并行启动，它们写出的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改，改错了还有版本历史可以回退。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://river-ranx.github.io/folio-web/zh/">
+  <link rel="alternate" hreflang="en" href="https://river-ranx.github.io/folio-web/">
+  <link rel="alternate" hreflang="zh-CN" href="https://river-ranx.github.io/folio-web/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://river-ranx.github.io/folio-web/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Folio">
+  <meta property="og:title" content="Folio for Mac：AI 写的 Markdown、Word、PDF，直接看、直接改">
+  <meta property="og:description" content="Folio 是一款 Mac 应用：Claude Code、ChatGPT、Gemini 并行启动，它们写出的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改，改错了还有版本历史可以回退。">
+  <meta property="og:url" content="https://river-ranx.github.io/folio-web/zh/">
+  <meta property="og:image" content="https://river-ranx.github.io/folio-web/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Folio 主页：一个工作空间，带 Agent 提问框、最近文件与格式概览">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Folio for Mac：AI 写的 Markdown、Word、PDF，直接看、直接改">
+  <meta name="twitter:description" content="Folio 是一款 Mac 应用：Claude Code、ChatGPT、Gemini 并行启动，它们写出的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改，改错了还有版本历史可以回退。">
+  <meta name="twitter:image" content="https://river-ranx.github.io/folio-web/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Folio 主页：一个工作空间，带 Agent 提问框、最近文件与格式概览">
+  <meta name="theme-color" content="#FBF6EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B0907" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="../assets/app-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png">
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/dm-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://river-ranx.github.io/folio-web/#site","name":"Folio","url":"https://river-ranx.github.io/folio-web/zh/","inLanguage":"zh-CN"},{"@type":"SoftwareApplication","@id":"https://river-ranx.github.io/folio-web/#app","name":"Folio Pro","applicationCategory":"ProductivityApplication","operatingSystem":"macOS 15+","softwareRequirements":"macOS 15 or later, Apple Silicon (M-series)","description":"Folio 是一款 Mac 应用：Claude Code、ChatGPT、Gemini 并行启动，它们写出的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改，改错了还有版本历史可以回退。","url":"https://river-ranx.github.io/folio-web/zh/","downloadUrl":"https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip","image":"https://river-ranx.github.io/folio-web/assets/og-image.jpg","screenshot":"https://river-ranx.github.io/folio-web/assets/og-image.jpg","featureList":["Claude Code、ChatGPT、Gemini 并行启动，会话按文件夹归类","原地编辑 Markdown、Word、Excel、PowerPoint 文件","PDF 工具箱：合并、拆分、裁剪、对比、压缩、加密、文字识别","版本历史，改错了可以回退","阅读代码、电子书与笔记","对当前文档直接向 AI 提问"],"inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"WebPage","@id":"https://river-ranx.github.io/folio-web/zh/#page","url":"https://river-ranx.github.io/folio-web/zh/","name":"Folio for Mac：AI 写的 Markdown、Word、PDF，直接看、直接改","description":"Folio 是一款 Mac 应用：Claude Code、ChatGPT、Gemini 并行启动，它们写出的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改，改错了还有版本历史可以回退。","inLanguage":"zh-CN","dateModified":"2026-12-16","isPartOf":{"@id":"https://river-ranx.github.io/folio-web/#site"},"about":{"@id":"https://river-ranx.github.io/folio-web/#app"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Folio 是什么？","acceptedAnswer":{"@type":"Answer","text":"Folio 是一款 Mac 应用，专为 AI 写出的各种文件而做：Claude Code、ChatGPT、Gemini 并行启动，它们生成的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改；改错了，还有版本历史当后悔药。"}},{"@type":"Question","name":"和「预览.app」/ Quick Look 有什么不同？","acceptedAnswer":{"@type":"Answer","text":"系统自带的预览只能「看一眼就关」。Folio 是为长时间停留打造的工作空间：多标签、跨文件搜索、双向编辑笔记、五种主题色，把「打开一下就走」变成「打开就能开始工作」。"}},{"@type":"Question","name":"我可以用它编辑文件吗？","acceptedAnswer":{"@type":"Answer","text":"可以。Markdown、代码、笔记和微软 Office 文件都能直接编辑；PDF 可以标注，也能合并、拆分、裁剪页面。"}},{"@type":"Question","name":"支持哪些 macOS 版本？","acceptedAnswer":{"@type":"Answer","text":"Folio 需要 macOS 15 或更高版本，并且是 Apple 芯片（M 系列）的 Mac，因为内置了本地模型。Windows 版即将到来。"}},{"@type":"Question","name":"搜索一万个文件的文件夹会不会很慢？","acceptedAnswer":{"@type":"Answer","text":"Folio 在你打开文件夹时就悄悄准备好，之后只在文件变化时跟进。一万个文件的大文件夹，输入即可命中，你不会感觉到它在工作。"}},{"@type":"Question","name":"我的数据安全吗？","acceptedAnswer":{"@type":"Answer","text":"Folio 本身不会把你的文件内容上传到任何地方，这是默认行为，没有「关闭云同步」的开关。你启动的 Agent 则按它们各自的服务条款与设置运行。"}},{"@type":"Question","name":"是否免费？","acceptedAnswer":{"@type":"Answer","text":"Folio Pro 目前完全免费。将来如果调整定价，会提前公布，早期用户会获得忠诚度优惠。"}}]}]}</script>
+</head>
+<body class="loading">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- sRGB 下计算：默认的 linearRGB 会把很暗的填色（深色模式的页面底色）算偏，和页面底色接不上 -->
+      <filter id="rough" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <path id="dd-star" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z"/>
+      <path id="dd-bubble" d="M24 26H104A14 14 0 0 1 118 40V78A14 14 0 0 1 104 92H62L40 112L44 92H24A14 14 0 0 1 10 78V40A14 14 0 0 1 24 26Z"/>
+      <path id="dd-cloud" d="M0 40 a22 22 0 0 1 8 -42 a30 30 0 0 1 56 -8 a24 24 0 0 1 44 20 a20 20 0 0 1 -6 30Z"/>
+      <g id="il-ground">
+        <path d="M0 118 C200 58 420 58 640 108 S1060 150 1240 88 S1400 78 1440 88 V190 H0Z" class="f-hill1 il-line"/>
+        <path d="M0 150 C240 108 480 118 720 150 S1160 176 1440 128 V190 H0Z" class="f-hill2 il-line"/>
+        <path d="M0 180 C300 160 600 186 900 172 S1300 164 1440 176 V190 H0Z" class="f-hill3 il-line"/>
+        <!-- 棒棒糖树 -->
+        <path d="M118 150V108" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="118" cy="92" r="30" class="f-sage il-line"/>
+        <path d="M108 96q8 -10 16 0" fill="none" class="il-line" stroke-width="2.5"/>
+        <path d="M1318 138V96" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1318" cy="78" r="34" class="f-butter il-line"/>
+        <path d="M1246 128V104" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1246" cy="92" r="20" class="f-tomato il-line"/>
+        <!-- 草丛与小花 -->
+        <path d="M300 152q-1 -10 -9 -17M300 152q-2 -12 1 -22M300 152q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M560 156q-1 -10 -9 -17M560 156q-2 -12 1 -22M560 156q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M980 160q-1 -10 -9 -17M980 160q-2 -12 1 -22M980 160q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M410 168V148M850 164V144M1130 170V150" fill="none" class="il-line"/>
+        <circle cx="410" cy="144" r="8" class="f-blush il-line" stroke-width="2.5"/>
+        <circle cx="850" cy="140" r="8" class="f-butter il-line" stroke-width="2.5"/>
+        <circle cx="1130" cy="146" r="8" class="f-blush il-line" stroke-width="2.5"/>
+      </g>
+    </defs>
+  </svg>
+  <nav class="navbar" aria-label="Main">
+    <div class="navbar-inner">
+      <a href="./" class="brand"><img src="../assets/app-icon.png" alt="Folio" width="26" height="26"> Folio</a>
+      <ul class="nav-links">
+        <li><a href="ai-agents/">Agent 并行</a></li>
+        <li><a href="markdown-editor/">Markdown 编辑器</a></li>
+        <li><a href="office-editor/">Office 编辑</a></li>
+        <li><a href="pdf-toolbox/">PDF 工具箱</a></li>
+        <li><a href="./#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" id="langSwitch">
+          <button class="lang-trigger" type="button" aria-haspopup="menu" aria-expanded="false" onclick="toggleLangMenu(event)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <span id="langLabel">中文</span>
+            <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu">
+            <a href="../" hreflang="en" lang="en" data-lang="en" aria-current="false"><svg class="check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>English</a>
+            <a href="./" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="true"><svg class="check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>中文</a>
+          </div>
+        </div>
+        <button class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21.752 15.002A9.718 9.718 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24"><path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0Zm11.394-5.834a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59Zm-1.06 11.668a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18Zm-7.834-5.16a.75.75 0 0 0 0-1.5H2.25a.75.75 0 0 0 0 1.5h1.916ZM6.343 17.834a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM3.692 4.63a.75.75 0 0 0 0 1.06l1.59 1.591a.75.75 0 0 0 1.061-1.06L4.752 4.63a.75.75 0 0 0-1.06 0ZM18 12a.75.75 0 0 1 .75-.75h2.25a.75.75 0 0 1 0 1.5h-2.25A.75.75 0 0 1 18 12Z"/></svg>
+        </button>
+        <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip" class="nav-cta">下载 Folio Pro</a>
+        <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="ai-agents/" onclick="closeMobileMenu()">Agent 并行</a>
+    <a href="markdown-editor/" onclick="closeMobileMenu()">Markdown 编辑器</a>
+    <a href="office-editor/" onclick="closeMobileMenu()">Office 编辑</a>
+    <a href="pdf-toolbox/" onclick="closeMobileMenu()">PDF 工具箱</a>
+    <a href="./#faq" onclick="closeMobileMenu()">常见问题</a>
+    <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip" onclick="closeMobileMenu()">下载 Folio Pro</a>
+  </div>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+
+      <svg class="hero-scene" viewBox="0 0 1440 820" focusable="false">
+        <!-- 云 -->
+        <g class="il-bob d1"><g transform="translate(150 118)">
+          <path d="M0 40 a22 22 0 0 1 8 -42 a30 30 0 0 1 56 -8 a24 24 0 0 1 44 20 a20 20 0 0 1 -6 30Z" class="f-paper il-line"/>
+        </g></g>
+        <!-- 文档 -->
+        <g transform="translate(110 236)"><g class="il-bob"><g filter="url(#rough)" transform="rotate(-8 64 82)">
+          <rect x="7" y="8" width="128" height="164" rx="12" class="il-shadow"/>
+          <rect width="128" height="164" rx="12" class="f-paper il-line"/>
+          <rect x="14" y="16" width="54" height="12" rx="6" class="f-tomato il-line" stroke-width="2"/>
+          <path d="M14 54h100M14 72h100M14 90h72M14 108h100M14 126h58" fill="none" class="il-line"/>
+        </g></g></g>
+        <!-- 表格 -->
+        <g transform="translate(196 462)"><g class="il-bob d2"><g filter="url(#rough)" transform="rotate(6 75 56)">
+          <rect x="7" y="8" width="150" height="112" rx="12" class="il-shadow"/>
+          <rect width="150" height="112" rx="12" class="f-sage il-line"/>
+          <path d="M0 28H150M0 56H150M0 84H150M50 0V112M100 0V112" fill="none" class="il-line" stroke-width="2"/>
+          <rect x="54" y="60" width="42" height="20" class="f-butter il-line" stroke-width="2"/>
+        </g></g></g>
+        <!-- 图片 -->
+        <g transform="translate(78 560)"><g class="il-bob d3"><g filter="url(#rough)" transform="rotate(-5 70 54)">
+          <rect x="7" y="8" width="140" height="108" rx="12" class="il-shadow"/>
+          <rect width="140" height="108" rx="12" class="f-sky il-line"/>
+          <circle cx="104" cy="34" r="14" class="f-sun il-line"/>
+          <path d="M3 100 L46 50 L80 84 L104 64 L137 100 Q140 108 128 108 H12 Q0 108 3 100Z" class="f-sage il-line"/>
+        </g></g></g>
+        <!-- 音符 -->
+        <g class="il-bob d1"><g transform="translate(318 352)">
+          <circle r="32" class="f-butter il-line"/>
+          <path d="M-6 12V-14L12 -18V8" fill="none" class="il-line" stroke-width="3.5"/>
+          <circle cx="-10" cy="13" r="6" class="f-ink"/><circle cx="8" cy="9" r="6" class="f-ink"/>
+        </g></g>
+
+        <!-- 太阳 -->
+        <g transform="translate(1160 158)"><g class="il-bob d2">
+          <path d="M0 -78V-62M0 62V78M-78 0H-62M62 0H78M-55 -55l11 11M44 44l11 11M55 -55l-11 11M-44 44l-11 11" fill="none" class="il-line il-deco"/>
+          <circle r="46" class="f-sun il-line"/>
+          <path d="M-18 -4q6 -8 12 0M10 -4q6 -8 12 0M-12 14q12 10 24 0" fill="none" class="il-line" stroke-width="2.5"/>
+        </g></g>
+        <!-- PDF -->
+        <g transform="translate(1236 262)"><g class="il-bob"><g filter="url(#rough)" transform="rotate(7 60 78)">
+          <rect x="7" y="8" width="120" height="156" rx="12" class="il-shadow"/>
+          <rect width="120" height="156" rx="12" class="f-tomato il-line"/>
+          <text x="60" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="34" class="f-paper" letter-spacing="-1">PDF</text>
+          <path d="M18 104h84M18 122h84M18 140h52" fill="none" class="il-line" stroke-width="3"/>
+        </g></g></g>
+        <!-- 幻灯片 -->
+        <g transform="translate(1100 468)"><g class="il-bob d3"><g filter="url(#rough)" transform="rotate(-6 85 59)">
+          <rect x="7" y="8" width="170" height="118" rx="12" class="il-shadow"/>
+          <rect width="170" height="118" rx="12" class="f-butter il-line"/>
+          <rect x="20" y="62" width="26" height="40" class="f-tomato il-line" stroke-width="2"/>
+          <rect x="58" y="42" width="26" height="60" class="f-sage il-line" stroke-width="2"/>
+          <rect x="96" y="54" width="26" height="48" class="f-sky il-line" stroke-width="2"/>
+          <path d="M20 26h60" fill="none" class="il-line" stroke-width="4"/>
+        </g></g></g>
+        <!-- 视频 -->
+        <g transform="translate(1186 604)"><g class="il-bob d1"><g filter="url(#rough)" transform="rotate(5 76 52)">
+          <rect x="7" y="8" width="152" height="104" rx="12" class="il-shadow"/>
+          <rect width="152" height="104" rx="12" class="f-sky il-line"/>
+          <circle cx="76" cy="52" r="26" class="f-paper il-line"/>
+          <path d="M69 40L90 52L69 64Z" class="f-tomato il-line" stroke-width="2.5"/>
+        </g></g></g>
+        <!-- 云（右） -->
+        <g class="il-bob d2"><g transform="translate(1290 196) scale(0.7)">
+          <path d="M0 40 a22 22 0 0 1 8 -42 a30 30 0 0 1 56 -8 a24 24 0 0 1 44 20 a20 20 0 0 1 -6 30Z" class="f-paper il-line"/>
+        </g></g>
+
+        <!-- 点缀：星芒、圆点、波浪线 -->
+        <path transform="translate(66 190) scale(1.1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-sun il-line" stroke-width="2"/><path transform="translate(330 230) scale(0.8)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-blush il-line" stroke-width="2"/><path transform="translate(70 470) scale(0.9)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-sun il-line" stroke-width="2"/><path transform="translate(384 560) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-sun il-line" stroke-width="2"/>
+        <path transform="translate(1060 300) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-sun il-line" stroke-width="2"/><path transform="translate(1360 470) scale(0.9)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-blush il-line" stroke-width="2"/><path transform="translate(1090 640) scale(0.8)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-sun il-line" stroke-width="2"/>
+        <circle cx="300" cy="150" r="7" class="f-tomato il-line" stroke-width="2"/>
+        <circle cx="1100" cy="210" r="6" class="f-sage il-line" stroke-width="2"/>
+        <circle cx="400" cy="480" r="6" class="f-sky il-line" stroke-width="2"/>
+        <circle cx="1366" cy="560" r="7" class="f-butter il-line" stroke-width="2"/>
+        <path d="M44 330q10 -12 20 0t20 0t20 0" fill="none" class="il-line il-deco" stroke-width="3"/>
+        <path d="M1316 540q10 -12 20 0t20 0t20 0" fill="none" class="il-line il-deco" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="hero-content" id="heroContent">
+        <img src="../assets/app-icon.png" alt="Folio" class="hero-icon" width="256" height="256">
+        <div class="hero-badge">
+          <span>Folio Pro · 为 Mac 而生</span>
+        </div>
+        <h1><span>AI 写的各种文件，</span><br><span class="serif">直接看、直接改。</span></h1>
+        <p class="hero-subtitle">PDF、Office、Markdown、代码、电子书⁠——打开就能看。</p>
+        <div class="hero-download">
+          <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip"
+             class="btn btn-accent">
+            <span>下载 Folio Pro</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="hero-meta-free">目前免费</span>
+          <span class="sep"></span>
+          <span>macOS 15+</span>
+          <span class="sep"></span>
+          <span>Apple 芯片（M 系列）</span>
+          <span class="sep"></span>
+          <span>Windows 版即将到来</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-window reveal">
+      <div class="hero-collage" aria-hidden="true">
+        <svg class="hc hc-back" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <g filter="url(#rough)">
+            <path d="M-21 1000 L-19 974 L-13 948 L-21 922 L-20 896 L-19 870 L-25 844 L-20 818 L-18 792 L-15 766 L-26 740 L-23 714 L-27 688 L-15 662 L-17 636 L-27 610 L-12 584 L-13 558 L-18 532 L-18 506 L-25 480 L-28 454 L-20 428 L-27 402 L-23 372 L-3 356 L15 336 L40 324 L59 307 L84 294 L100 273 L121 258 L144 237 L170 220 L192 198 L214 176 L243 167 L273 155 L302 141 L327 126 L347 144 L364 166 L378 188 L396 208 L401 236 L421 255 L430 283 L450 303 L457 332 L472 355 L498 372 L510 398 L515 428 L538 444 L548 470 L573 485 L594 502 L604 528 L619 550 L643 565 L665 583 L682 606 L695 633 L717 651 L744 664 L763 685 L784 700 L805 717 L817 743 L843 753 L859 774 L881 790 L905 808 L896 835 L906 863 L898 890 L906 918 L901 945 L905 973 L900 1000Z" class="f-peri il-line"/>
+            <path d="M696 999 L715 976 L720 949 L719 921 L736 898 L733 869 L743 844 L758 820 L762 793 L761 764 L783 742 L778 713 L787 686 L810 666 L821 638 L837 614 L851 588 L868 564 L891 544 L894 516 L907 490 L911 462 L919 436 L935 411 L935 382 L944 355 L956 330 L955 298 L965 270 L986 246 L995 218 L996 187 L1006 157 L1029 138 L1048 116 L1054 85 L1080 68 L1085 44 L1109 65 L1131 87 L1155 108 L1177 133 L1175 163 L1198 182 L1203 209 L1221 230 L1234 260 L1254 233 L1274 206 L1303 180 L1318 205 L1345 215 L1363 235 L1381 257 L1404 236 L1421 209 L1437 182 L1453 160 L1465 186 L1468 212 L1464 239 L1461 265 L1467 291 L1465 318 L1462 344 L1459 370 L1466 396 L1462 422 L1454 449 L1452 475 L1457 501 L1457 528 L1459 554 L1466 580 L1467 606 L1468 632 L1453 659 L1457 685 L1453 711 L1468 738 L1458 764 L1460 790 L1456 816 L1463 842 L1452 869 L1467 895 L1459 921 L1456 948 L1454 974 L1460 1000Z" class="f-mist il-line"/>
+          </g>
+        </svg>
+        <svg class="hc hc-mid" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <g filter="url(#rough)"><path d="M-20 1000 L-20 422 L24 372 L24 422 L44 407 L88 358 L88 407 L108 392 L152 343 L152 392 L172 378 L216 328 L216 378 L236 362 L280 313 L280 362 L300 348 L344 298 L344 348 L364 333 L408 284 L408 333 L428 318 L472 269 L472 318 L492 304 L536 254 L536 304 L556 289 L600 240 L600 289 L620 274 L664 225 L664 274 L684 260 L728 210 L728 260 L748 244 L792 195 L792 244 L812 230 L856 180 L856 230 L876 215 L920 166 L920 215 L940 200 L984 151 L984 200 L1004 186 L1048 136 L1048 186 L1070 1000Z" class="f-paper il-line"/></g>
+        </svg>
+        <svg class="hc hc-front" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <defs><clipPath id="ruledClip"><path d="M1106 1000 L1112 974 L1120 949 L1124 923 L1127 897 L1124 871 L1129 845 L1129 819 L1130 793 L1138 767 L1145 742 L1148 716 L1149 690 L1154 667 L1164 639 L1179 614 L1198 592 L1212 567 L1228 541 L1254 525 L1281 509 L1305 490 L1329 470 L1357 466 L1384 458 L1408 443 L1432 429 L1466 424 L1456 450 L1466 476 L1457 503 L1459 529 L1462 555 L1457 581 L1466 607 L1464 633 L1461 660 L1466 686 L1456 712 L1463 738 L1464 764 L1465 791 L1458 817 L1461 843 L1458 869 L1458 895 L1456 921 L1454 948 L1458 974 L1460 1000Z"/></clipPath></defs>
+          <g filter="url(#rough)">
+            <path d="M1062 474 L1078 457 L1095 442 L1113 427 L1126 407 L1145 393 L1161 380 L1186 370 L1210 357 L1236 352 L1259 343 L1284 348 L1308 356 L1332 360 L1356 370 L1381 377 L1398 360 L1421 353 L1443 344 L1456 328 L1458 352 L1461 376 L1458 400 L1459 424 L1461 448 L1458 469 L1442 490 L1418 500 L1403 521 L1380 531 L1356 527 L1331 525 L1308 516 L1284 513 L1260 507 L1234 513 L1211 528 L1187 540 L1161 546 L1139 552 L1121 566 L1101 576 L1078 579 L1062 592 L1059 568 L1064 544 L1058 520 L1062 496 L1060 472Z" class="f-ink"/>
+            <path d="M1106 1000 L1112 974 L1120 949 L1124 923 L1127 897 L1124 871 L1129 845 L1129 819 L1130 793 L1138 767 L1145 742 L1148 716 L1149 690 L1154 667 L1164 639 L1179 614 L1198 592 L1212 567 L1228 541 L1254 525 L1281 509 L1305 490 L1329 470 L1357 466 L1384 458 L1408 443 L1432 429 L1466 424 L1456 450 L1466 476 L1457 503 L1459 529 L1462 555 L1457 581 L1466 607 L1464 633 L1461 660 L1466 686 L1456 712 L1463 738 L1464 764 L1465 791 L1458 817 L1461 843 L1458 869 L1458 895 L1456 921 L1454 948 L1458 974 L1460 1000Z" class="f-butter il-line"/>
+            <g clip-path="url(#ruledClip)" fill="none" class="il-sage-line"><path d="M1090 438H1470"/><path d="M1090 464H1470"/><path d="M1090 490H1470"/><path d="M1090 516H1470"/><path d="M1090 542H1470"/><path d="M1090 568H1470"/><path d="M1090 594H1470"/><path d="M1090 620H1470"/><path d="M1090 646H1470"/><path d="M1090 672H1470"/><path d="M1090 698H1470"/><path d="M1090 724H1470"/><path d="M1090 750H1470"/><path d="M1090 776H1470"/><path d="M1090 802H1470"/><path d="M1090 828H1470"/><path d="M1090 854H1470"/><path d="M1090 880H1470"/><path d="M1090 906H1470"/><path d="M1090 932H1470"/><path d="M1090 958H1470"/><path d="M1090 984H1470"/></g>
+          </g>
+        </svg>
+        <svg class="hero-clouds" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <g filter="url(#rough)">
+            <path d="M-40 160 V73 C-34 12 77 15 83 75 C89 29 204 23 210 69 C217 18 343 22 350 73 C358 7 493 11 500 77 C506 28 613 31 619 81 C625 22 740 27 747 85 C754 38 875 34 881 81 C888 28 1010 27 1017 80 C1021 22 1104 28 1109 85 C1115 22 1235 22 1242 86 C1249 20 1380 11 1387 76 C1393 9 1498 20 1504 87 V160Z" class="f-cloud il-line il-cloud-edge"/>
+            <path d="M-40 160 V111 C-35 69 53 76 58 119 C63 81 149 76 153 113 C158 65 244 66 249 114 C253 78 320 73 324 109 C329 74 429 80 434 115 C440 69 547 74 553 119 C558 85 649 72 654 107 C659 69 746 68 750 105 C755 63 828 62 833 104 C837 61 920 74 925 117 C930 72 1022 66 1027 112 C1031 60 1115 56 1119 108 C1125 62 1233 71 1239 117 C1244 78 1321 68 1325 108 C1329 66 1395 75 1399 116 C1404 65 1505 59 1511 110 V160Z" class="f-bg il-line il-cloud-edge"/>
+          </g>
+        </svg>
+      </div>
+      <div class="hero-window-inner is-window">
+        <img src="../assets/welcome/folio-welcome-1000.webp" srcset="../assets/welcome/folio-welcome-1000.webp 1000w, ../assets/welcome/folio-welcome.webp 2000w" sizes="(max-width: 1100px) 94vw, 1024px" alt="Folio 主页：一个工作空间，带 Agent 提问框、最近文件与格式概览" width="2200" height="1448" loading="eager" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Pillars：四个卖点 -->
+    <section class="pillars" id="features">
+      <h2 class="sr-only">为什么选择 Folio</h2>
+      <div class="pillars-grid">
+        <div class="pillar t-sky reveal reveal-d1">
+          <div class="pillar-art" aria-hidden="true"><div class="pi office">
+            <div class="pi-tile" style="--c:var(--ill-sky)"><span>W</span></div>
+            <div class="pi-tile" style="--c:var(--ill-sage)"><span>X</span></div>
+            <div class="pi-tile" style="--c:var(--ill-tomato)"><span>P</span></div>
+          </div></div>
+          <h3>Office 编辑</h3>
+          <p>直接打开编辑微软 Office 系列文件。</p>
+        </div>
+        <div class="pillar t-sage reveal reveal-d2">
+          <div class="pillar-art" aria-hidden="true"><div class="pi mdown">
+            <div class="pi-tile" style="--c:var(--ill-butter)"><span>#</span></div>
+            <div class="pi-sheet"><i class="hd"></i><i></i><i style="width:80%"></i><span class="pi-li"><i></i></span><span class="pi-li"><i style="flex:.7"></i></span><i style="width:60%"></i></div>
+          </div></div>
+          <h3>Markdown 编辑</h3>
+          <p>精美、好用的 Markdown 编辑器，不用再记语法。</p>
+        </div>
+        <div class="pillar t-butter reveal reveal-d3">
+          <div class="pillar-art" aria-hidden="true"><div class="pi agents">
+            <div class="pi-sheet" style="--c:var(--ill-tomato)"><span class="pi-who"></span><i></i><i></i></div>
+            <div class="pi-sheet" style="--c:var(--ill-sage);--dl:.3s"><span class="pi-who"></span><i></i><i></i></div>
+            <div class="pi-sheet" style="--c:var(--ill-sky);--dl:.6s"><span class="pi-who"></span><i></i><i></i></div>
+          </div></div>
+          <h3>Agent 并行</h3>
+          <p>多个项目忙不过来？Claude Code、ChatGPT、Gemini 并行启动！</p>
+        </div>
+        <div class="pillar t-blush reveal reveal-d4">
+          <div class="pillar-art" aria-hidden="true"><div class="pi hist">
+            <div class="pi-sheet"></div>
+            <div class="pi-sheet"></div>
+            <div class="pi-sheet"><i style="width:60%;height:.6em"></i><i></i><i style="width:84%"></i><i></i><i style="width:50%"></i></div>
+            <div class="back"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 10a5.8 5.8 0 1 0 1.9-4.3"/><path d="M3.6 3.4v3h3"/><path d="M10 7v3.2l2 1.3"/></svg></div>
+          </div></div>
+          <h3>版本历史</h3>
+          <p>改错了，误删了文件，没关系，有后悔药。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-blush reveal">
+      <div class="split-inner">
+        <div class="split-text">
+          <span class="eyebrow">office</span>
+          <h2><span>直接打开编辑</span><span class="serif">微软 Office 系列文件</span></h2>
+          <p>样式、行距、分页，都在右侧面板。</p>
+          <ul>
+            <li>格式、插入、审阅、视图、文档，五个面板各管一件事</li>
+            <li>段落样式、行距、缩进、分页控制一应俱全</li>
+            <li>Word、Excel、PowerPoint 直接编辑，Pages、Numbers、Keynote 也能一键打开</li>
+          </ul>
+          <a class="text-link" href="office-editor/">Office 编辑<span aria-hidden="true"> →</span></a>
+        </div>
+        <div class="split-image is-window">
+          <img src="../assets/landings/05-word-1000.webp" srcset="../assets/landings/05-word-1000.webp 1000w, ../assets/landings/05-word.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 编辑 Word 文档，右侧是段落样式面板" width="2000" height="1332" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(-8 46 54)"><rect x="25" y="33" width="56" height="56" rx="13" class="il-shadow"/><rect x="18" y="26" width="56" height="56" rx="13" class="f-sage il-line"/><text x="46" y="63" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="26" class="f-ink">X</text></g><g transform="rotate(10 90 86)"><rect x="69" y="65" width="56" height="56" rx="13" class="il-shadow"/><rect x="62" y="58" width="56" height="56" rx="13" class="f-tomato il-line"/><text x="90" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="26" class="f-ink">P</text></g></g></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-sky reverse reveal">
+      <div class="split-inner">
+        <div class="split-image is-window">
+          <img src="../assets/landings/05-pdf-1000.webp" srcset="../assets/landings/05-pdf-1000.webp 1000w, ../assets/landings/05-pdf.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 的 PDF 工具箱：合并、拆分、裁剪、水印、对比、压缩，以及页面缩略图" width="2000" height="1316" loading="lazy" decoding="async">
+          <svg class="dd dd-tl" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d3"><g filter="url(#rough)"><g transform="rotate(-24 70 70)"><circle cx="58" cy="115" r="16" class="il-shadow"/><circle cx="94" cy="115" r="16" class="il-shadow"/><circle cx="52" cy="108" r="16" class="f-tomato il-line"/><circle cx="88" cy="108" r="16" class="f-tomato il-line"/><circle cx="52" cy="108" r="6.5" class="f-paper il-line"/><circle cx="88" cy="108" r="6.5" class="f-paper il-line"/><path d="M50 94 L96 16 Q102 10 103 18 L62 100Z" class="f-paper il-line"/><path d="M90 94 L44 16 Q38 10 37 18 L78 100Z" class="f-paper il-line"/><circle cx="70" cy="70" r="4.5" class="f-ink"/></g></g></g></svg>
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">pdf toolbox</span>
+          <h2><span>PDF 工具箱，</span><span class="serif">都在本机完成</span></h2>
+          <p>合并、拆分、压缩、文字识别、加密，文件不用上传。</p>
+          <ul>
+            <li>页面缩略图一览，整理页面一步到位</li>
+            <li>合并、拆分、裁剪、对比、修复、压缩、加密</li>
+            <li>默认都在本机完成，只有标注「在线」的功能才会联网</li>
+          </ul>
+          <a class="text-link" href="pdf-toolbox/">PDF 工具箱<span aria-hidden="true"> →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-sage reveal">
+      <div class="split-inner">
+        <div class="split-text">
+          <span class="eyebrow">markdown</span>
+          <h2><span>精美，好用的</span><span class="serif">Markdown 编辑器</span></h2>
+          <p>不用再记语法，标题、表格、引用随手插入。</p>
+          <ul>
+            <li>所写即所见，整洁清爽</li>
+            <li>预览、源码、查找，三种视图一键切换</li>
+            <li>系统、学术、阅读三种版式，缩放随心</li>
+          </ul>
+          <a class="text-link" href="markdown-editor/">Markdown 编辑器<span aria-hidden="true"> →</span></a>
+        </div>
+        <div class="split-image is-window">
+          <img src="../assets/landings/04-markdown-1000.webp" srcset="../assets/landings/04-markdown-1000.webp 1000w, ../assets/landings/04-markdown.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 的 Markdown 编辑器与右侧「格式」面板：标题、显示模式、文字格式与颜色" width="2000" height="1299" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d3"><g filter="url(#rough)"><g transform="rotate(-35 70 70)"><path d="M8 58H98L124 70L98 82H8Z" class="il-shadow" transform="translate(5 6)"/><rect x="8" y="58" width="20" height="24" rx="6" class="f-blush il-line"/><rect x="22" y="58" width="12" height="24" class="f-paper il-line"/><rect x="34" y="58" width="64" height="24" class="f-sun il-line"/><path d="M34 70H98" fill="none" class="il-line" style="stroke-width:2"/><path d="M98 58L124 70L98 82Z" class="f-paper il-line"/><path d="M115 66L124 70L115 74Z" class="f-ink"/></g></g></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="pro" id="pro">
+    <svg class="pro-sky" viewBox="0 0 1440 320" aria-hidden="true" focusable="false">
+      <g transform="translate(1196 112)"><g class="il-bob d2">
+        <circle r="46" class="f-butter il-line"/>
+        <circle cx="-14" cy="-12" r="9" class="f-sun il-line" stroke-width="2"/>
+        <circle cx="16" cy="8" r="12" class="f-sun il-line" stroke-width="2"/>
+        <circle cx="-6" cy="24" r="6" class="f-sun il-line" stroke-width="2"/>
+      </g></g>
+      <path transform="translate(1090 70) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(1330 210) scale(0.8)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(1380 60) scale(0.7)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/>
+      <path transform="translate(250 90) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(130 200) scale(0.7)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(360 200) scale(0.6)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="190" cy="40" r="5" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="1010" cy="170" r="5" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="60" cy="110" r="4" class="f-butter il-line" stroke-width="2"/>
+    </svg>
+          <div class="container">
+        <div class="section-head reveal">
+          <span class="pro-badge"><b>AGENTS</b></span>
+          <h2><span>多个项目忙不过来？</span><span class="serif">Claude Code、ChatGPT、Gemini 并行启动！</span></h2>
+          <p>命令行智能体按文件夹归类，直接在你的资料里开工。</p>
+          <a class="text-link" href="ai-agents/">Agent 并行<span aria-hidden="true"> →</span></a>
+        </div>
+
+        <div class="pro-shots">
+          <figure class="pro-shot reveal">
+            <div class="pro-shot-frame">
+              <img src="../assets/landings/10-agent-terminal-1000.webp" srcset="../assets/landings/10-agent-terminal-1000.webp 1000w, ../assets/landings/10-agent-terminal.webp 2000w" sizes="(max-width: 1100px) 94vw, 1024px" alt="Folio 的 AI 标签页正在运行 Antigravity CLI，侧栏按文件夹列出 Agent 会话" width="2000" height="1295" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(7 70 70)"><path d="M70 34V18" fill="none" class="il-line il-deco" style="stroke-width:4"/><circle cx="70" cy="15" r="7" class="f-tomato il-line"/><rect x="22" y="58" width="12" height="24" rx="4" class="f-sage il-line"/><rect x="106" y="58" width="12" height="24" rx="4" class="f-sage il-line"/><rect x="37" y="42" width="80" height="66" rx="18" class="il-shadow"/><rect x="30" y="34" width="80" height="66" rx="18" class="f-butter il-line"/><circle cx="54" cy="62" r="7" class="f-ink"/><circle cx="86" cy="62" r="7" class="f-ink"/><circle cx="44" cy="78" r="5" class="f-blush"/><circle cx="96" cy="78" r="5" class="f-blush"/><path d="M58 80q12 9 24 0" fill="none" class="il-line" style="stroke-width:3.5"/></g></g></g></svg>
+            </div>
+          </figure>
+        </div>
+
+        <div class="pro-grid">
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+            <h3>终端与 AI 标签页</h3>
+            <p>在要修改的文件旁边，直接运行 Claude Code、Codex 等命令行工具。</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-3 3.5-9.5 5"/></svg></div>
+            <h3>完整 Git</h3>
+            <p>打开的每个仓库都能看提交历史、Diff 与 Blame。</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+            <h3>本地模型</h3>
+            <p>语义搜索、离线翻译与 OCR，在你的 Mac 上运行。</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>语言服务</h3>
+            <p>通过 LSP 为 Go、Rust、Python、TS/JS、Java 提供代码智能。</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+            <h3>任务与日历</h3>
+            <p>任务放在工作旁边，与菜单栏日历联动。</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19z"/></svg></div>
+            <h3>iCloud 同步</h3>
+            <p>支持 iCloud 同步，以及更多翻译引擎。</p>
+          </div>
+        </div>
+
+        <div class="pro-cta reveal">
+          <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip"
+             class="btn btn-accent">
+            <span>下载 Folio Pro</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <span class="pro-req">macOS 15+ · 仅 Apple 芯片（M 系列）· 目前免费 · Windows 版即将到来</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-butter reverse reveal">
+      <div class="split-inner">
+        <div class="split-image is-window">
+          <img src="../assets/landings/11-ask-ai-1000.webp" srcset="../assets/landings/11-ask-ai-1000.webp 1000w, ../assets/landings/11-ask-ai.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Ask AI 面板浮在 Markdown 文档上，输入框里是一条翻译请求" width="2000" height="1323" loading="lazy" decoding="async">
+          <svg class="dd dd-tl" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(5 64 64)"><use href="#dd-bubble" class="il-shadow" x="7" y="8"/><use href="#dd-bubble" class="f-paper il-line"/><use href="#dd-star" class="f-sun il-line" style="stroke-width:2" transform="translate(64 59) scale(1.6)"/><use href="#dd-star" class="f-blush il-line" style="stroke-width:3" transform="translate(96 42) scale(.7)"/></g></g></g></svg>
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">ask ai</span>
+          <h2><span>在文档里，</span><span class="serif">随时问 AI</span></h2>
+          <p>总结、翻译、找结论，就在当前文档里完成。</p>
+          <ul>
+            <li>右下角一键唤出，当前文件自动带上</li>
+            <li>总结这一段、提炼结论</li>
+            <li>也可以让它翻译成其他语言</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-peri reveal">
+      <div class="split-inner">
+        <div class="split-text">
+          <span class="eyebrow">e‑books</span>
+          <h2><span>电子书，</span><span class="serif">像在纸上读</span></h2>
+          <p>字号、栏宽、字体、背景，随心调整。</p>
+          <ul>
+            <li>滚动与分页两种阅读方式</li>
+            <li>字号、栏宽、字体、背景自由调节</li>
+            <li>目录一键跳章</li>
+          </ul>
+        </div>
+        <div class="split-image is-window">
+          <img src="../assets/landings/08-epub-1000.webp" srcset="../assets/landings/08-epub-1000.webp 1000w, ../assets/landings/08-epub.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 阅读 EPUB，右侧是布局、字号、栏宽、字体与背景设置" width="2000" height="1322" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><path d="M56 34q-9 -10 0 -20M78 34q-9 -10 0 -20" fill="none" class="il-line il-deco"/><ellipse cx="74" cy="116" rx="50" ry="10" class="il-shadow"/><ellipse cx="70" cy="110" rx="50" ry="10" class="f-paper il-line"/><path d="M106 56a16 16 0 0 1 0 32" fill="none" class="il-line il-deco" style="stroke-width:7"/><path d="M30 46H108V64a39 40 0 0 1 -78 0Z" class="il-shadow" transform="translate(6 6)"/><path d="M30 46H108V64a39 40 0 0 1 -78 0Z" class="f-blush il-line"/><ellipse cx="69" cy="46" rx="39" ry="7" class="f-paper il-line"/></g></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-sage reverse reveal">
+      <div class="split-inner">
+        <div class="split-image is-window">
+          <img src="../assets/landings/02-code-reading-1000.webp" srcset="../assets/landings/02-code-reading-1000.webp 1000w, ../assets/landings/02-code-reading.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 阅读 SQL 文件：语法着色、行号和缩进参考线，左侧是项目文件夹树" width="2000" height="1310" loading="lazy" decoding="async">
+          <svg class="dd dd-tl" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d1"><g filter="url(#rough)"><g transform="rotate(-8 64 64)"><rect x="23" y="35" width="96" height="74" rx="16" class="il-shadow"/><rect x="16" y="27" width="96" height="74" rx="16" class="f-sky il-line"/><path d="M48 50L34 64L48 78M80 50L94 64L80 78M70 46L58 82" fill="none" class="il-line" style="stroke-width:6"/></g></g></g></svg>
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">code reading</span>
+          <h2><span>优雅的代码阅读</span><span class="serif">清爽，不累眼</span></h2>
+          <p>主流编程语言一应俱全。语法着色清爽、缩进对齐整齐，让代码读起来像读散文一样舒服。</p>
+          <ul>
+            <li>主流编程语言全覆盖</li>
+            <li>舒服的字号、行距与配色，长时间阅读不累</li>
+            <li>文件夹并排浏览，需要时随时切换</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="formats-strip" id="formats">
+      <div class="container reveal">
+        <span class="eyebrow">supported formats</span>
+        <h3>常见格式，都能直接打开</h3>
+      </div>
+      <div class="formats-marquee" aria-hidden="true">
+        <div class="formats-track" id="formatsTrack">
+          <span class="format-chip">PDF</span><span class="format-chip">Word</span><span class="format-chip">Excel</span><span class="format-chip">PowerPoint</span><span class="format-chip">Pages</span><span class="format-chip">Numbers</span><span class="format-chip">Keynote</span><span class="format-chip">Markdown</span><span class="format-chip">代码</span><span class="format-chip">音频</span><span class="format-chip">3D 模型</span><span class="format-chip">数据表</span><span class="format-chip">CSV</span><span class="format-chip">电子书</span><span class="format-chip">漫画</span><span class="format-chip">Notebook</span><span class="format-chip">字体</span><span class="format-chip">压缩包</span><span class="format-chip">PDF</span><span class="format-chip">Word</span><span class="format-chip">Excel</span><span class="format-chip">PowerPoint</span><span class="format-chip">Pages</span><span class="format-chip">Numbers</span><span class="format-chip">Keynote</span><span class="format-chip">Markdown</span><span class="format-chip">代码</span><span class="format-chip">音频</span><span class="format-chip">3D 模型</span><span class="format-chip">数据表</span><span class="format-chip">CSV</span><span class="format-chip">电子书</span><span class="format-chip">漫画</span><span class="format-chip">Notebook</span><span class="format-chip">字体</span><span class="format-chip">压缩包</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-blush reveal" id="themes">
+      <div class="split-inner">
+        <div class="split-text">
+          <span class="eyebrow">themes</span>
+          <h2><span>五种主题色，</span><span class="serif">换个心情</span></h2>
+          <p>石墨、蓝、绿、紫、黄任选，侧栏、标签栏与面板整体换色。</p>
+          <ul>
+            <li>一键切换，立即生效</li>
+            <li>深浅自动跟随系统</li>
+            <li>字体、行高、阅读宽度都能自己调</li>
+          </ul>
+        </div>
+        <div class="split-image is-window is-fan">
+          <img src="../assets/landings/07-themes-1000.webp" srcset="../assets/landings/07-themes-1000.webp 1000w, ../assets/landings/07-themes.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="五套 Folio 配色⁠——石墨、紫、黄、绿、蓝⁠——以层叠窗口展示" width="2000" height="942" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d1"><g filter="url(#rough)"><g transform="rotate(-40 70 70)"><path d="M8 62H70V58H90Q118 56 128 70Q118 84 90 82H70V78H8Z" class="il-shadow" transform="translate(5 6)"/><rect x="8" y="62" width="66" height="16" rx="8" class="f-tomato il-line"/><rect x="70" y="58" width="20" height="24" rx="3" class="f-paper il-line"/><path d="M90 58Q118 56 128 70Q118 84 90 82Z" class="f-peri il-line"/></g><circle cx="112" cy="116" r="7" class="f-peri il-line"/></g></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-butter reverse reveal">
+      <div class="split-inner">
+        <div class="split-image is-window">
+          <img src="../assets/landings/09-history-1000.webp" srcset="../assets/landings/09-history-1000.webp 1000w, ../assets/landings/09-history.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="Folio 的历史版本：左侧是版本列表，右侧是并排对比" width="2000" height="1299" loading="lazy" decoding="async">
+          <svg class="dd dd-tl" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d3"><g filter="url(#rough)"><circle cx="78" cy="80" r="40" class="il-shadow"/><circle cx="72" cy="74" r="40" class="f-paper il-line"/><path d="M72 40v7M72 101v7M38 74h7M99 74h7" fill="none" class="il-line"/><path d="M72 74V52M72 74L88 84" fill="none" class="il-line" style="stroke-width:5"/><circle cx="72" cy="74" r="4.5" class="f-tomato il-line"/><path d="M72 22A52 52 0 0 0 20 74M11 64L20 76L29 64" fill="none" class="il-line il-deco" style="stroke-width:4.5"/></g></g></svg>
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">version history</span>
+          <h2><span>改错了，误删了文件，</span><span class="serif">没关系，有后悔药</span></h2>
+          <p>自动保存每个版本，随时找回。</p>
+          <ul>
+            <li>自动备份，也可以随时手动保存版本</li>
+            <li>并排对比任意两个版本，增删一目了然</li>
+            <li>每个版本都写明改了哪些文件</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">还有更多</span>
+          <h2><span>不只是看，更是</span><span class="serif accent">用得顺手。</span></h2>
+          <p>每一个细节，都为了让你在文件之间穿梭得更安静、更专注。</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <h3>访达式标签</h3>
+            <p>每个工作空间记得你的滚动位置和上次打开的文件。</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h3>秒找任何东西</h3>
+            <p>按内容搜索，不止文件名。笔记里的一句话也能瞬间命中。</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>多文件夹并列</h3>
+            <p>几个项目同时挂着，左边一棵清晰的文件树。</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+            <h3>3D 模型与字体预览</h3>
+            <p>三维模型可以转着看，字体可以一目了然地试。</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div>
+            <h3>表格与数据</h3>
+            <p>电子表格与数据表直接查看、排序、筛选。</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <h3>无干扰阅读</h3>
+            <p>透明标题栏、阅读宽度可调，让文字成为主角。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">常见问题</span>
+          <h2>仍有疑问？</h2>
+          <svg class="dd dd-faq" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(-8 64 64)">
+            <use href="#dd-bubble" class="il-shadow" x="7" y="8"/><use href="#dd-bubble" class="f-butter il-line"/>
+            <text x="64" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="44" class="f-ink">?</text>
+          </g></g></g></svg>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q1" aria-controls="faq-a1" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>Folio 是什么？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <p>Folio 是一款 Mac 应用，专为 AI 写出的各种文件而做：Claude Code、ChatGPT、Gemini 并行启动，它们生成的 Markdown、Word、PDF 等文件就在旁边打开，直接看、直接改；改错了，还有版本历史当后悔药。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q2" aria-controls="faq-a2" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>和「预览.app」/ Quick Look 有什么不同？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <p>系统自带的预览只能「看一眼就关」。Folio 是为长时间停留打造的工作空间：多标签、跨文件搜索、双向编辑笔记、五种主题色，把「打开一下就走」变成「打开就能开始工作」。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q3" aria-controls="faq-a3" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>我可以用它编辑文件吗？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <p>可以。Markdown、代码、笔记和微软 Office 文件都能直接编辑；PDF 可以标注，也能合并、拆分、裁剪页面。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q4" aria-controls="faq-a4" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>支持哪些 macOS 版本？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <p>Folio 需要 macOS 15 或更高版本，并且是 Apple 芯片（M 系列）的 Mac，因为内置了本地模型。Windows 版即将到来。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q5" aria-controls="faq-a5" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>搜索一万个文件的文件夹会不会很慢？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <p>Folio 在你打开文件夹时就悄悄准备好，之后只在文件变化时跟进。一万个文件的大文件夹，输入即可命中，你不会感觉到它在工作。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q6" aria-controls="faq-a6" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>我的数据安全吗？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <p>Folio 本身不会把你的文件内容上传到任何地方，这是默认行为，没有「关闭云同步」的开关。你启动的 Agent 则按它们各自的服务条款与设置运行。</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q7" aria-controls="faq-a7" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>是否免费？</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">
+              <p>Folio Pro 目前完全免费。将来如果调整定价，会提前公布，早期用户会获得忠诚度优惠。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="download">
+      <svg class="cta-sky" viewBox="0 0 1440 260" aria-hidden="true" focusable="false">
+        <g class="il-bob d1"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(150 120) scale(1.15)"/></g>
+        <g class="il-bob d2"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(1190 60) scale(0.85)"/></g>
+        <g class="il-bob d3"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(1290 190) scale(0.6)"/></g>
+        <use href="#dd-star" class="f-sun il-line" transform="translate(340 60)"/>
+        <use href="#dd-star" class="f-blush il-line" transform="translate(96 220) scale(0.8)"/>
+        <use href="#dd-star" class="f-sun il-line" transform="translate(1110 220) scale(0.9)"/>
+        <path class="dd-trail" d="M1440 30 Q1300 10 1215 100"/>
+        <g transform="translate(1232 108) rotate(133)"><g filter="url(#rough)">
+          <path d="M0 0 L58 18 L0 38 L12 18Z" class="f-paper il-line"/>
+          <path d="M12 18 H58" fill="none" class="il-line" style="stroke-width:2"/>
+        </g></g>
+      </svg>
+      <svg class="cta-ground" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><use href="#il-ground"/></svg>
+      <div class="container">
+        <span class="eyebrow reveal" style="margin-bottom:20px;">准备好了吗？</span>
+        <h2 class="reveal"><span>AI 写的各种文件，</span><span class="serif">直接看、直接改。</span></h2>
+        <div class="cta-buttons reveal">
+          <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip"
+             class="btn btn-accent">
+            <span>下载 Folio Pro</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+        <p class="cta-note reveal">Folio Pro 目前免费 · Windows 版即将到来</p>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="container-wide">
+      <div class="footer-inner">
+        <a href="./" class="brand"><img src="../assets/app-icon.png" alt="Folio" width="22" height="22"> Folio</a>
+        <ul class="footer-links" aria-label="Folio 页面">
+          <li><a href="ai-agents/">Agent 并行</a></li>
+          <li><a href="markdown-editor/">Markdown 编辑器</a></li>
+          <li><a href="office-editor/">Office 编辑</a></li>
+          <li><a href="pdf-toolbox/">PDF 工具箱</a></li>
+        </ul>
+        <span class="footer-copy">© 2026 Folio · 为 macOS 而生</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

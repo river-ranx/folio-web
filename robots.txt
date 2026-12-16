@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://river-ranx.github.io/folio-web/sitemap.xml

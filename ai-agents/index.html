@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('theme')==='dark')d.classList.add('dark');}catch(e){}})();</script>
+  <title>Run Claude Code, ChatGPT &amp; Gemini Side by Side on Mac — Folio</title>
+  <meta name="description" content="Run Claude Code, ChatGPT and Gemini side by side on your Mac, organized by folder, right next to the Markdown, Word and PDF files they write. Free for now.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://river-ranx.github.io/folio-web/ai-agents/">
+  <link rel="alternate" hreflang="en" href="https://river-ranx.github.io/folio-web/ai-agents/">
+  <link rel="alternate" hreflang="zh-CN" href="https://river-ranx.github.io/folio-web/zh/ai-agents/">
+  <link rel="alternate" hreflang="x-default" href="https://river-ranx.github.io/folio-web/ai-agents/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Folio">
+  <meta property="og:title" content="Run Claude Code, ChatGPT &amp; Gemini Side by Side on Mac — Folio">
+  <meta property="og:description" content="Run Claude Code, ChatGPT and Gemini side by side on your Mac, organized by folder, right next to the Markdown, Word and PDF files they write. Free for now.">
+  <meta property="og:url" content="https://river-ranx.github.io/folio-web/ai-agents/">
+  <meta property="og:image" content="https://river-ranx.github.io/folio-web/assets/og-ai-agents.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Folio&#x27;s AI tab running Antigravity CLI, with agent sessions listed per folder in the sidebar">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Run Claude Code, ChatGPT &amp; Gemini Side by Side on Mac — Folio">
+  <meta name="twitter:description" content="Run Claude Code, ChatGPT and Gemini side by side on your Mac, organized by folder, right next to the Markdown, Word and PDF files they write. Free for now.">
+  <meta name="twitter:image" content="https://river-ranx.github.io/folio-web/assets/og-ai-agents.jpg">
+  <meta name="twitter:image:alt" content="Folio&#x27;s AI tab running Antigravity CLI, with agent sessions listed per folder in the sidebar">
+  <meta name="theme-color" content="#FBF6EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B0907" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="../assets/app-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png">
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/dm-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://river-ranx.github.io/folio-web/#site","name":"Folio","url":"https://river-ranx.github.io/folio-web/","inLanguage":"en"},{"@type":"SoftwareApplication","@id":"https://river-ranx.github.io/folio-web/#app","name":"Folio Pro","applicationCategory":"ProductivityApplication","operatingSystem":"macOS 15+","softwareRequirements":"macOS 15 or later, Apple Silicon (M-series)","description":"Folio is a Mac app for the files AI writes. Run Claude Code, ChatGPT and Gemini side by side, edit Markdown, Word and PDF in place, and undo bad edits.","url":"https://river-ranx.github.io/folio-web/","downloadUrl":"https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip","image":"https://river-ranx.github.io/folio-web/assets/og-image.jpg","screenshot":"https://river-ranx.github.io/folio-web/assets/og-ai-agents.jpg","featureList":["Run Claude Code, ChatGPT and Gemini side by side, with sessions grouped by folder","Edit Markdown, Word, Excel and PowerPoint files in place","PDF toolbox: merge, split, crop, compare, compress, encrypt and OCR","Version history to undo bad edits","Read code, e-books and notes","Ask AI about the document you have open"],"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"WebPage","@id":"https://river-ranx.github.io/folio-web/ai-agents/#page","url":"https://river-ranx.github.io/folio-web/ai-agents/","name":"Run Claude Code, ChatGPT & Gemini Side by Side on Mac — Folio","description":"Run Claude Code, ChatGPT and Gemini side by side on your Mac, organized by folder, right next to the Markdown, Word and PDF files they write. Free for now.","inLanguage":"en","dateModified":"2026-12-16","isPartOf":{"@id":"https://river-ranx.github.io/folio-web/#site"},"about":{"@id":"https://river-ranx.github.io/folio-web/#app"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://river-ranx.github.io/folio-web/"},{"@type":"ListItem","position":2,"name":"Agents side by side","item":"https://river-ranx.github.io/folio-web/ai-agents/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Folio?","acceptedAnswer":{"@type":"Answer","text":"Folio is a Mac app for every file your AI writes. Run Claude Code, ChatGPT and Gemini side by side, open the Markdown, Word and PDF files they produce right next to them, read and edit in place — and rely on version history if an edit goes wrong."}},{"@type":"Question","name":"Is my data safe?","acceptedAnswer":{"@type":"Answer","text":"Folio itself never uploads your files anywhere — it is the default, with no cloud toggle to switch off. The agents you launch run under their own terms and settings."}},{"@type":"Question","name":"Which macOS versions are supported?","acceptedAnswer":{"@type":"Answer","text":"Folio needs macOS 15 or later on an Apple Silicon (M-series) Mac, because it bundles on-device models. Windows is coming."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Folio Pro is free for now. If pricing changes, it will be announced in advance, and early users get a loyalty discount."}}]}]}</script>
+</head>
+<body class="loading">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- sRGB 下计算：默认的 linearRGB 会把很暗的填色（深色模式的页面底色）算偏，和页面底色接不上 -->
+      <filter id="rough" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <path id="dd-star" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z"/>
+      <path id="dd-bubble" d="M24 26H104A14 14 0 0 1 118 40V78A14 14 0 0 1 104 92H62L40 112L44 92H24A14 14 0 0 1 10 78V40A14 14 0 0 1 24 26Z"/>
+      <path id="dd-cloud" d="M0 40 a22 22 0 0 1 8 -42 a30 30 0 0 1 56 -8 a24 24 0 0 1 44 20 a20 20 0 0 1 -6 30Z"/>
+      <g id="il-ground">
+        <path d="M0 118 C200 58 420 58 640 108 S1060 150 1240 88 S1400 78 1440 88 V190 H0Z" class="f-hill1 il-line"/>
+        <path d="M0 150 C240 108 480 118 720 150 S1160 176 1440 128 V190 H0Z" class="f-hill2 il-line"/>
+        <path d="M0 180 C300 160 600 186 900 172 S1300 164 1440 176 V190 H0Z" class="f-hill3 il-line"/>
+        <!-- 棒棒糖树 -->
+        <path d="M118 150V108" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="118" cy="92" r="30" class="f-sage il-line"/>
+        <path d="M108 96q8 -10 16 0" fill="none" class="il-line" stroke-width="2.5"/>
+        <path d="M1318 138V96" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1318" cy="78" r="34" class="f-butter il-line"/>
+        <path d="M1246 128V104" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1246" cy="92" r="20" class="f-tomato il-line"/>
+        <!-- 草丛与小花 -->
+        <path d="M300 152q-1 -10 -9 -17M300 152q-2 -12 1 -22M300 152q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M560 156q-1 -10 -9 -17M560 156q-2 -12 1 -22M560 156q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M980 160q-1 -10 -9 -17M980 160q-2 -12 1 -22M980 160q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M410 168V148M850 164V144M1130 170V150" fill="none" class="il-line"/>
+        <circle cx="410" cy="144" r="8" class="f-blush il-line" stroke-width="2.5"/>
+        <circle cx="850" cy="140" r="8" class="f-butter il-line" stroke-width="2.5"/>
+        <circle cx="1130" cy="146" r="8" class="f-blush il-line" stroke-width="2.5"/>
+      </g>
+    </defs>
+  </svg>
+  <nav class="navbar" aria-label="Main">
+    <div class="navbar-inner">
+      <a href="../" class="brand"><img src="../assets/app-icon.png" alt="Folio" width="26" height="26"> Folio</a>
+      <ul class="nav-links">
+        <li><a href="./">Agents side by side</a></li>
+        <li><a href="../markdown-editor/">Markdown editor</a></li>
+        <li><a href="../office-editor/">Office editor</a></li>
+        <li><a href="../pdf-toolbox/">PDF toolbox</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" id="langSwitch">
+          <button class="lang-trigger" type="button" aria-haspopup="menu" aria-expanded="false" onclick="toggleLangMenu(event)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <span id="langLabel">English</span>
+            <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu">
+            <a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true"><svg class="check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>English</a>
+            <a href="../zh/ai-agents/" hreflang="zh-CN" lang="zh-CN" data-lang="zh" aria-current="false"><svg class="check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>中文</a>
+          </div>
+        </div>
+        <button class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21.752 15.002A9.718 9.718 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24"><path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0Zm11.394-5.834a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59Zm-1.06 11.668a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18Zm-7.834-5.16a.75.75 0 0 0 0-1.5H2.25a.75.75 0 0 0 0 1.5h1.916ZM6.343 17.834a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM3.692 4.63a.75.75 0 0 0 0 1.06l1.59 1.591a.75.75 0 0 0 1.061-1.06L4.752 4.63a.75.75 0 0 0-1.06 0ZM18 12a.75.75 0 0 1 .75-.75h2.25a.75.75 0 0 1 0 1.5h-2.25A.75.75 0 0 1 18 12Z"/></svg>
+        </button>
+        <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip" class="nav-cta">Get Folio Pro</a>
+        <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="./" onclick="closeMobileMenu()">Agents side by side</a>
+    <a href="../markdown-editor/" onclick="closeMobileMenu()">Markdown editor</a>
+    <a href="../office-editor/" onclick="closeMobileMenu()">Office editor</a>
+    <a href="../pdf-toolbox/" onclick="closeMobileMenu()">PDF toolbox</a>
+    <a href="../#faq" onclick="closeMobileMenu()">FAQ</a>
+    <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip" onclick="closeMobileMenu()">Get Folio Pro</a>
+  </div>
+  <header class="page-head">
+    <div class="container">
+      <span class="eyebrow">agents</span>
+      <h1>Run your AI agents right next to the files they write</h1>
+      <p class="page-lead">Folio organizes CLI agents by folder and opens the Markdown, Word and PDF files they produce right beside them — read, edit and undo in one place.</p>
+      <div class="page-head-cta">
+        <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip" class="btn btn-accent"><span>Get Folio Pro</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <span class="pro-req">macOS 15+ · Apple Silicon (M-series) · Free for now · Windows is coming</span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="pro" id="pro">
+    <svg class="pro-sky" viewBox="0 0 1440 320" aria-hidden="true" focusable="false">
+      <g transform="translate(1196 112)"><g class="il-bob d2">
+        <circle r="46" class="f-butter il-line"/>
+        <circle cx="-14" cy="-12" r="9" class="f-sun il-line" stroke-width="2"/>
+        <circle cx="16" cy="8" r="12" class="f-sun il-line" stroke-width="2"/>
+        <circle cx="-6" cy="24" r="6" class="f-sun il-line" stroke-width="2"/>
+      </g></g>
+      <path transform="translate(1090 70) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(1330 210) scale(0.8)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(1380 60) scale(0.7)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/>
+      <path transform="translate(250 90) scale(1)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(130 200) scale(0.7)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/><path transform="translate(360 200) scale(0.6)" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="190" cy="40" r="5" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="1010" cy="170" r="5" class="f-butter il-line" stroke-width="2"/>
+      <circle cx="60" cy="110" r="4" class="f-butter il-line" stroke-width="2"/>
+    </svg>
+          <div class="container">
+        <div class="section-head reveal">
+          <span class="pro-badge"><b>AGENTS</b></span>
+          <h2><span>Too many projects at once?</span><span class="serif">Run Claude Code, ChatGPT and Gemini side by side.</span></h2>
+          <p>CLI agents organized by folder, working right inside your files.</p>
+          
+        </div>
+
+        <div class="pro-shots">
+          <figure class="pro-shot reveal">
+            <div class="pro-shot-frame">
+              <img src="../assets/landings/10-agent-terminal-1000.webp" srcset="../assets/landings/10-agent-terminal-1000.webp 1000w, ../assets/landings/10-agent-terminal.webp 2000w" sizes="(max-width: 1100px) 94vw, 1024px" alt="Folio&#x27;s AI tab running Antigravity CLI, with agent sessions listed per folder in the sidebar" width="2000" height="1295" loading="lazy" decoding="async">
+          <svg class="dd dd-br" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(7 70 70)"><path d="M70 34V18" fill="none" class="il-line il-deco" style="stroke-width:4"/><circle cx="70" cy="15" r="7" class="f-tomato il-line"/><rect x="22" y="58" width="12" height="24" rx="4" class="f-sage il-line"/><rect x="106" y="58" width="12" height="24" rx="4" class="f-sage il-line"/><rect x="37" y="42" width="80" height="66" rx="18" class="il-shadow"/><rect x="30" y="34" width="80" height="66" rx="18" class="f-butter il-line"/><circle cx="54" cy="62" r="7" class="f-ink"/><circle cx="86" cy="62" r="7" class="f-ink"/><circle cx="44" cy="78" r="5" class="f-blush"/><circle cx="96" cy="78" r="5" class="f-blush"/><path d="M58 80q12 9 24 0" fill="none" class="il-line" style="stroke-width:3.5"/></g></g></g></svg>
+            </div>
+          </figure>
+        </div>
+
+        <div class="pro-grid">
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+            <h3>Terminal &amp; AI tab</h3>
+            <p>Run Claude Code, Codex and other CLIs right next to the files they change.</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-3 3.5-9.5 5"/></svg></div>
+            <h3>Full Git client</h3>
+            <p>History, diff and blame for every repository you open.</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+            <h3>On-device models</h3>
+            <p>Semantic search, offline translation and OCR, running on your Mac.</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Language servers</h3>
+            <p>Code intelligence for Go, Rust, Python, TS/JS and Java via LSP.</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+            <h3>Tasks &amp; calendar</h3>
+            <p>Keep tasks next to your work, linked to the menu-bar calendar.</p>
+          </div>
+          <div class="pro-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19z"/></svg></div>
+            <h3>iCloud sync</h3>
+            <p>Sync with iCloud, plus more translation engines to choose from.</p>
+          </div>
+        </div>
+
+        <div class="pro-cta reveal">
+          <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip"
+             class="btn btn-accent">
+            <span>Get Folio Pro</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <span class="pro-req">macOS 15+ · Apple Silicon (M-series) · Free for now · Windows is coming</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="split tone-butter reverse reveal">
+      <div class="split-inner">
+        <div class="split-image is-window">
+          <img src="../assets/landings/11-ask-ai-1000.webp" srcset="../assets/landings/11-ask-ai-1000.webp 1000w, ../assets/landings/11-ask-ai.webp 2000w" sizes="(max-width: 900px) 92vw, 560px" alt="The Ask AI panel floating over a Markdown document, with a translation request typed in" width="2000" height="1323" loading="lazy" decoding="async">
+          <svg class="dd dd-tl" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(5 64 64)"><use href="#dd-bubble" class="il-shadow" x="7" y="8"/><use href="#dd-bubble" class="f-paper il-line"/><use href="#dd-star" class="f-sun il-line" style="stroke-width:2" transform="translate(64 59) scale(1.6)"/><use href="#dd-star" class="f-blush il-line" style="stroke-width:3" transform="translate(96 42) scale(.7)"/></g></g></g></svg>
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">ask ai</span>
+          <h2><span>Ask AI</span><span class="serif">without leaving the page</span></h2>
+          <p>Summarize, translate and find answers inside the document you are reading.</p>
+          <ul>
+            <li>Open it from the corner — the current file comes along</li>
+            <li>Summarize a passage or pull out the takeaway</li>
+            <li>Or have it translate into another language</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="related"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">more</span><h2>Explore more of Folio</h2></div>
+      <div class="related-grid">
+      <a class="related-card" href="../"><h3>Home</h3><p>PDF, Office, Markdown, code and e‑books — just open and read.</p></a>
+      <a class="related-card" href="../markdown-editor/"><h3>Markdown editor</h3><p>No syntax to memorize. Headings, tables and callouts in a click.</p></a>
+      <a class="related-card" href="../office-editor/"><h3>Office editor</h3><p>Open and edit Microsoft Office files directly.</p></a>
+      <a class="related-card" href="../pdf-toolbox/"><h3>PDF toolbox</h3><p>Merge, split, compress, OCR and protect — without uploading a thing.</p></a>
+      </div>
+    </div></section>
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Still curious?</h2>
+          <svg class="dd dd-faq" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><g class="il-bob d2"><g filter="url(#rough)"><g transform="rotate(-8 64 64)">
+            <use href="#dd-bubble" class="il-shadow" x="7" y="8"/><use href="#dd-bubble" class="f-butter il-line"/>
+            <text x="64" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="44" class="f-ink">?</text>
+          </g></g></g></svg>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q1" aria-controls="faq-a1" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>What is Folio?</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <p>Folio is a Mac app for every file your AI writes. Run Claude Code, ChatGPT and Gemini side by side, open the Markdown, Word and PDF files they produce right next to them, read and edit in place — and rely on version history if an edit goes wrong.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q6" aria-controls="faq-a6" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>Is my data safe?</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <p>Folio itself never uploads your files anywhere — it is the default, with no cloud toggle to switch off. The agents you launch run under their own terms and settings.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q4" aria-controls="faq-a4" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>Which macOS versions are supported?</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <p>Folio needs macOS 15 or later on an Apple Silicon (M-series) Mac, because it bundles on-device models. Windows is coming.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q" id="faq-q7" aria-controls="faq-a7" onclick="toggleFaq(this)" aria-expanded="false">
+              <span>Is it free?</span>
+              <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">
+              <p>Folio Pro is free for now. If pricing changes, it will be announced in advance, and early users get a loyalty discount.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="download">
+      <svg class="cta-sky" viewBox="0 0 1440 260" aria-hidden="true" focusable="false">
+        <g class="il-bob d1"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(150 120) scale(1.15)"/></g>
+        <g class="il-bob d2"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(1190 60) scale(0.85)"/></g>
+        <g class="il-bob d3"><use href="#dd-cloud" class="f-cloud il-line il-cloud-edge" transform="translate(1290 190) scale(0.6)"/></g>
+        <use href="#dd-star" class="f-sun il-line" transform="translate(340 60)"/>
+        <use href="#dd-star" class="f-blush il-line" transform="translate(96 220) scale(0.8)"/>
+        <use href="#dd-star" class="f-sun il-line" transform="translate(1110 220) scale(0.9)"/>
+        <path class="dd-trail" d="M1440 30 Q1300 10 1215 100"/>
+        <g transform="translate(1232 108) rotate(133)"><g filter="url(#rough)">
+          <path d="M0 0 L58 18 L0 38 L12 18Z" class="f-paper il-line"/>
+          <path d="M12 18 H58" fill="none" class="il-line" style="stroke-width:2"/>
+        </g></g>
+      </svg>
+      <svg class="cta-ground" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><use href="#il-ground"/></svg>
+      <div class="container">
+        <span class="eyebrow reveal" style="margin-bottom:20px;">ready?</span>
+        <h2 class="reveal"><span>Every file your AI writes.</span><span class="serif">Read it and edit it right where it is.</span></h2>
+        <div class="cta-buttons reveal">
+          <a href="https://github.com/river-ranx/folio-web/releases/latest/download/Folio-Pro.zip"
+             class="btn btn-accent">
+            <span>Get Folio Pro</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+        <p class="cta-note reveal">Folio Pro is free for now · Windows is coming</p>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="container-wide">
+      <div class="footer-inner">
+        <a href="../" class="brand"><img src="../assets/app-icon.png" alt="Folio" width="22" height="22"> Folio</a>
+        <ul class="footer-links" aria-label="Folio pages">
+          <li><a href="./">Agents side by side</a></li>
+          <li><a href="../markdown-editor/">Markdown editor</a></li>
+          <li><a href="../office-editor/">Office editor</a></li>
+          <li><a href="../pdf-toolbox/">PDF toolbox</a></li>
+        </ul>
+        <span class="footer-copy">© 2026 Folio · Made for macOS</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

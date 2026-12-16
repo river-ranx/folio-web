@@ -1,0 +1,33 @@
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- sRGB 下计算：默认的 linearRGB 会把很暗的填色（深色模式的页面底色）算偏，和页面底色接不上 -->
+      <filter id="rough" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <path id="dd-star" d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z"/>
+      <path id="dd-bubble" d="M24 26H104A14 14 0 0 1 118 40V78A14 14 0 0 1 104 92H62L40 112L44 92H24A14 14 0 0 1 10 78V40A14 14 0 0 1 24 26Z"/>
+      <path id="dd-cloud" d="M0 40 a22 22 0 0 1 8 -42 a30 30 0 0 1 56 -8 a24 24 0 0 1 44 20 a20 20 0 0 1 -6 30Z"/>
+      <g id="il-ground">
+        <path d="M0 118 C200 58 420 58 640 108 S1060 150 1240 88 S1400 78 1440 88 V190 H0Z" class="f-hill1 il-line"/>
+        <path d="M0 150 C240 108 480 118 720 150 S1160 176 1440 128 V190 H0Z" class="f-hill2 il-line"/>
+        <path d="M0 180 C300 160 600 186 900 172 S1300 164 1440 176 V190 H0Z" class="f-hill3 il-line"/>
+        <!-- 棒棒糖树 -->
+        <path d="M118 150V108" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="118" cy="92" r="30" class="f-sage il-line"/>
+        <path d="M108 96q8 -10 16 0" fill="none" class="il-line" stroke-width="2.5"/>
+        <path d="M1318 138V96" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1318" cy="78" r="34" class="f-butter il-line"/>
+        <path d="M1246 128V104" fill="none" class="il-line" stroke-width="4"/>
+        <circle cx="1246" cy="92" r="20" class="f-tomato il-line"/>
+        <!-- 草丛与小花 -->
+        <path d="M300 152q-1 -10 -9 -17M300 152q-2 -12 1 -22M300 152q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M560 156q-1 -10 -9 -17M560 156q-2 -12 1 -22M560 156q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M980 160q-1 -10 -9 -17M980 160q-2 -12 1 -22M980 160q3 -9 11 -14" fill="none" class="il-line"/>
+        <path d="M410 168V148M850 164V144M1130 170V150" fill="none" class="il-line"/>
+        <circle cx="410" cy="144" r="8" class="f-blush il-line" stroke-width="2.5"/>
+        <circle cx="850" cy="140" r="8" class="f-butter il-line" stroke-width="2.5"/>
+        <circle cx="1130" cy="146" r="8" class="f-blush il-line" stroke-width="2.5"/>
+      </g>
+    </defs>
+  </svg>

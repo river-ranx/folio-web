@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """生成站点自托管的字体文件（assets/fonts/）。
 
-为什么要子集化：这是静态单页，中英两套文案都写在 index.html 里。中文字体完整版十几 MB，
+为什么要子集化：中英两套文案都在 src/i18n.json 里。中文字体完整版十几 MB，
 所以只保留页面实际用到的字；拉丁字体保留完整的 Latin 字符集，英文文案怎么改都不缺字。
 
-什么时候要重跑：中文文案里出现了新的汉字或符号。不重跑也不会坏，缺的字会退回系统字体。
+什么时候要重跑：src/i18n.json 的中文文案里出现了新的汉字或符号。不重跑也不会坏，缺的字会退回系统字体。
 
 用法：
     python3 -m venv .cache/venv && .cache/venv/bin/pip install fonttools brotli
@@ -25,7 +25,8 @@ from fontTools.varLib import instancer
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "fonts"
 OUT = ROOT / "assets" / "fonts"
-PAGE = ROOT / "index.html"
+# 页面文案的唯一来源：字典 + 各区块模板 + 构建脚本里拼出来的文字
+TEXT_SOURCES = [ROOT / "src" / "i18n.json", ROOT / "scripts" / "build.py", *sorted((ROOT / "src").rglob("*.html"))]
 
 GF = "https://raw.githubusercontent.com/google/fonts/main/ofl"
 # 文楷：新版（v1.5x）最粗只到 Medium；v1.320/v1.330 的 Bold 字符映射表不规范，fontTools 读不了，所以固定 v1.315
@@ -67,7 +68,7 @@ def fetch(url: str, dest: pathlib.Path) -> pathlib.Path:
 
 
 def main() -> None:
-    page_chars = set(PAGE.read_text(encoding="utf-8"))
+    page_chars = set("".join(p.read_text(encoding="utf-8") for p in TEXT_SOURCES))
     unicodes = {
         "latin": sorted(set(LATIN) | {ord(c) for c in page_chars if ord(c) < 0x2E80}),
         "page": sorted({ord(c) for c in page_chars if ord(c) >= 0x20}),
